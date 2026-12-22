@@ -1,0 +1,4 @@
+d = {"a": [1, 2, 3], "b": [4, 5], "c": [6]}
+
+result = {k: sum(v) / len(v) for k, v in d.items()}
+print(result)
